@@ -11,16 +11,18 @@ Once this is set go to google chrome and type in [http://172.16.1.](http://172.1
 
 Hostname is set to wk1 
 
+![image](https://user-images.githubusercontent.com/113813026/229326255-8ff22fc4-6cb0-4213-b38b-11fe124b0967.png)
 
 
 Creating users on wk1
 
 Go to lusrmgr.msc
 
-
+![image](https://user-images.githubusercontent.com/113813026/229326278-659fcc49-c300-4795-94ba-c7319322a89c.png)
 
 Right click on users to create a new user 
 
+![image](https://user-images.githubusercontent.com/113813026/229326292-b4609639-7663-47f6-a711-5dae74d344e3.png)
 
 
 Password: Champlain@22Student 
@@ -28,8 +30,24 @@ Password: Champlain@22Student
 Add user to the local administrator group 
 Right click on your new user and go into properties and go to member of 
 
-
-
+![image](https://user-images.githubusercontent.com/113813026/229326300-4bb44d88-768c-4f8f-abc7-d40f597b7048.png)
 
 Log out of the default user and log into your newly created account 
 Once this is done you can log into your newly created user
+
+![image](https://user-images.githubusercontent.com/113813026/229326316-4e708a25-90b2-4cea-8a97-97802421acba.png)
+
+Joining wk1 and wk2 to the domain (done after mgmt config)
+
+Go into file manager and right click on this pc and go to properties 
+
+![image](https://user-images.githubusercontent.com/113813026/229326342-8f9c9628-17ae-45d4-bf6c-35a2a88b6d67.png)
+
+Click change settings and then click on change…
+
+![image](https://user-images.githubusercontent.com/113813026/229326350-b1cd8c63-3e66-4f76-92a3-163fe3af0761.png)
+
+
+Once you add the domain you want to join, click okay and a prompt will pop up asking you for credentials. Use your -adm account you made on management.
+
+Restart your computer. 
