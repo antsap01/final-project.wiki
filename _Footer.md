@@ -4,3 +4,4 @@
 |[Wk2](https://github.com/antsap01/final-project/wiki/Wk2)|172.16.1.101|windows 10|
 |[MGMT](https://github.com/antsap01/final-project/wiki/MGMT01)|172.16.1.14|windows 10|
 |[DC01](https://github.com/antsap01/final-project/wiki/DC01)|172.16.1.12|Windows 2019 server|
+|
