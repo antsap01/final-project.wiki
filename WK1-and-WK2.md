@@ -37,6 +37,27 @@ Once this is done you can log into your newly created user
 
 ![image](https://user-images.githubusercontent.com/113813026/229326316-4e708a25-90b2-4cea-8a97-97802421acba.png)
 
+Wk2 setup 
+
+Follow the same steps as wk1
+
+Wk2 IP address: 172.16.1.101 /24
+Default gateway 172.16.1.2
+DNS before configuration: 8.8.8.8 after change it to 172.16.1.12 (dc01 address) 
+
+![image](https://user-images.githubusercontent.com/113813026/229326396-cca16ae3-36f7-46cb-9ba2-4db0ced0867f.png)
+
+Hostname : wk2
+
+![image](https://user-images.githubusercontent.com/113813026/229326401-25732e34-fee5-417c-adc5-6079bf9464a2.png)
+
+
+New user: 
+
+![image](https://user-images.githubusercontent.com/113813026/229326402-2c1bfa42-c24e-4b46-8cc5-633876560024.png)
+
+
+
 Joining wk1 and wk2 to the domain (done after mgmt config)
 
 Go into file manager and right click on this pc and go to properties 
