@@ -17,7 +17,7 @@ Once here you'll see this as an option Add dc01
 Once added you should see ADDS
 
 ![image](https://user-images.githubusercontent.com/113813026/229326569-62f0c7d5-343a-4d3f-96da-0655aa13d738.png)
-
+This adds the forest that was created on DCO1 onto mgmt
 
 Now we have to add this server role to mgmt 
 
