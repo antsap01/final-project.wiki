@@ -5,3 +5,5 @@
 |[MGMT](https://github.com/antsap01/final-project/wiki/MGMT01)|172.16.1.14|windows 10|
 |[DC01](https://github.com/antsap01/final-project/wiki/DC01)|172.16.1.12|Windows 2019 server|
 |[DC03](https://github.com/antsap01/final-project/wiki/DC03)|172.16.1.13|Windows 2019 server|
+|[dhcp1](https://github.com/antsap01/final-project/wiki/DHCP1-and-DHCP2)|172.16.1.10|Centos 7| 
+|[dhcp2](https://github.com/antsap01/final-project/wiki/DHCP1-and-DHCP2)|172.16.1.12|Centos 7|
