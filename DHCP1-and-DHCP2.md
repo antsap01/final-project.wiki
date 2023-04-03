@@ -23,3 +23,8 @@ Creating a new user on dhcp1
 run the command sudo useradd team1
 sudo passwd team1 (password = Ch@mpl@in22 )
 usermod -aG wheel team1
+
+Installing the DHCP service on DHCP 1 and 2
+
+start by running the command sudo yum install -y dhcp
+
