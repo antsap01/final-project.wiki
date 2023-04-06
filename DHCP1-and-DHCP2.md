@@ -32,5 +32,16 @@ start by running the command sudo yum install -y dhcp
 
 Configuring DHCP 
 
+Run sudo -i to elevate your account to a root user 
+next go into the conf file /etc/dhcp/dhcp.conf and add the following configurations
+
+![image](https://user-images.githubusercontent.com/113813026/230485206-7f138c04-3fd4-4e30-881e-33db66874f54.png)
+
+run systemctl start dhcpd to start the services
+
+run systemctl status dhcpd to view if it is running
+
+![image](https://user-images.githubusercontent.com/113813026/230485423-935331f4-80fa-43bb-8445-ee42421d9671.png)
+
 
 
