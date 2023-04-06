@@ -28,3 +28,9 @@ Installing the DHCP service on DHCP 1 and 2
 
 start by running the command sudo yum install -y dhcp
 
+![image](https://user-images.githubusercontent.com/113813026/230481778-86214151-442c-4a8b-b38b-e117a993dbc7.png)
+
+Configuring DHCP 
+
+
+
