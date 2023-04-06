@@ -46,6 +46,9 @@ run systemctl status dhcpd to view if it is running
 run systemctl enable dhcpd to make sure when you shutdown the host the services still will run so you don't have to start it each time you start up the host
 
 Add dhcp service to the firewall 
+
 ![image](https://user-images.githubusercontent.com/113813026/230487551-c73b2b37-3c35-4b13-b4f9-f211e4744be3.png)
+
+applying DHCP on wk1 & wk2
 
 
