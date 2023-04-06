@@ -43,5 +43,6 @@ run systemctl status dhcpd to view if it is running
 
 ![image](https://user-images.githubusercontent.com/113813026/230485423-935331f4-80fa-43bb-8445-ee42421d9671.png)
 
+run systemctl enable dhcpd to make sure when you shutdown the host the services still will run so you don't have to start it each time you start up the host
 
 
