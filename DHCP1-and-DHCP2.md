@@ -51,4 +51,8 @@ Add dhcp service to the firewall
 
 applying DHCP on wk1 & wk2
 
+go into the Enthernet Properties and go into IPV4 properties and select obtain and IP and DNS address automatically 
+
+![image](https://user-images.githubusercontent.com/113813026/230490083-8939fad4-8564-4d15-b0d7-5c777cada3a9.png)
+
 
