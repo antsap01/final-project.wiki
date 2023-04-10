@@ -35,7 +35,7 @@ start by running the command sudo yum install -y dhcp
 Configuring DHCP 
 
 Run sudo -i to elevate your account to a root user 
-next go into the conf file /etc/dhcp/dhcp.conf and add the following configurations
+next go into the conf file /etc/dhcp/dhcpd.conf and add the following configurations
 
 ![image](https://user-images.githubusercontent.com/113813026/230485206-7f138c04-3fd4-4e30-881e-33db66874f54.png)
 
