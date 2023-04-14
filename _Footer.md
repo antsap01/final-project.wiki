@@ -7,7 +7,7 @@
 |[DC03](https://github.com/antsap01/final-project/wiki/DC03)|172.16.1.13|Windows 2019 server|
 |[dhcp1](https://github.com/antsap01/final-project/wiki/DHCP1-and-DHCP2)|172.16.1.10|Centos 7| 
 |[dhcp2](https://github.com/antsap01/final-project/wiki/DHCP1-and-DHCP2)|172.16.1.12|Centos 7|
-||172.16.200|Ubuntu |
+|[mgmt2](https://github.com/antsap01/final-project/wiki/MGMT2)|172.16.200|Ubuntu |
 
 Network diagram 
 
