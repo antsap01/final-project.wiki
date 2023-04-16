@@ -7,8 +7,8 @@ Go inside the /etc/netplan directory and edit the 00-installer-config.yaml file.
 
 Create a configuration that looks like this:
 
+![image](https://user-images.githubusercontent.com/113813026/232259310-1ed6f73f-2f88-47f3-b1bf-fbbc32b8a473.png)
 
-![image](https://user-images.githubusercontent.com/113813026/231943163-81de98c8-094d-4d9a-be4a-78ba1658a2e5.png)
 
 
 run netplan apply to set these settings and to check if these settings worked run ip addr
