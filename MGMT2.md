@@ -40,6 +40,27 @@ passwd deployer
 
 usermod -aG sudo deployer
 
+Creating the rsa key pair
+
+run the command ssh-key -t rsa -C "final"
+
+enter a passphrase: champlainkey
+
+once that is done you should see an output that looks like this: 
+
+![image](https://user-images.githubusercontent.com/113813026/232510655-7b641da1-fdfd-4f24-92ec-4d8d5e8f6faf.png)
+
+once these are created go to your /home/deployer/.ssh directory and you should see these two files 
+
+![image](https://user-images.githubusercontent.com/113813026/232511379-07383e22-77bf-4a66-83ca-c883eecac4ef.png)
+
+copy the id_rsa.pub file over to the util box
+
+
+
+
+
+
 
 
 
