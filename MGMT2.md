@@ -56,6 +56,7 @@ once these are created go to your /home/deployer/.ssh directory and you should s
 
 copy the id_rsa.pub file over to the util box
 
+run the command: ssh-copy-id -i /home/deployer/.ssh/id_rsa.pub deployer@172.16.1.15
 
 
 
