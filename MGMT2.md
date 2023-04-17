@@ -58,6 +58,13 @@ copy the id_rsa.pub file over to the util box
 
 run the command: ssh-copy-id -i /home/deployer/.ssh/id_rsa.pub deployer@172.16.1.15
 
+if this worked you should now see an authorized_keys file in your .ssh/ directory that is located on your util box 
+
+this file should contain the id_rsa.pub key you created on mgmt2
+
+![image](https://user-images.githubusercontent.com/113813026/232517400-2031e98c-ace5-4a36-ad54-db0f612470f4.png)
+
+
 
 
 
