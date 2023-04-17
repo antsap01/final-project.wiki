@@ -5,7 +5,7 @@ Configuring the network:
 
 Go inside the /etc/netplan directory and edit the 00-installer-config.yaml file.
 
-Create a configuration that looks like this:
+Create a configuration that looks like this
 
 ![image](https://user-images.githubusercontent.com/113813026/232259310-1ed6f73f-2f88-47f3-b1bf-fbbc32b8a473.png)
 
@@ -40,7 +40,7 @@ passwd deployer
 
 usermod -aG sudo deployer
 
-Creating the rsa key pair
+Creating the rsa key pair:
 
 run the command ssh-key -t rsa -C "final"
 
@@ -54,7 +54,7 @@ once these are created go to your /home/deployer/.ssh directory and you should s
 
 ![image](https://user-images.githubusercontent.com/113813026/232511379-07383e22-77bf-4a66-83ca-c883eecac4ef.png)
 
-copy the id_rsa.pub file over to the util box
+copy the id_rsa.pub file over to the util box:
 
 run the command: ssh-copy-id -i /home/deployer/.ssh/id_rsa.pub deployer@172.16.1.15
 
@@ -63,6 +63,16 @@ if this worked you should now see an authorized_keys file in your .ssh/ director
 this file should contain the id_rsa.pub key you created on mgmt2
 
 ![image](https://user-images.githubusercontent.com/113813026/232517400-2031e98c-ace5-4a36-ad54-db0f612470f4.png)
+
+downloading ansible on mgmt2: 
+
+run the command 
+
+sudo apt install ansible sshpass python3-paramiko
+
+after this is intalled run mkdir -r ansible/roles in your home directory 
+
+![image](https://user-images.githubusercontent.com/113813026/232530653-7d014556-d12c-41a2-a026-6f0a486ac7a0.png)
 
 
 
