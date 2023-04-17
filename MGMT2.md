@@ -22,7 +22,7 @@ run hostnamectl set-hostname mgmt02. If successful hostname should show this as 
 ![image](https://user-images.githubusercontent.com/113813026/231943624-e3ebec4e-8e42-4e71-8fc1-9f726df279dc.png)
 
 
-creating a new suer on mgmt02:
+creating a new user on mgmt02:
 
 As for creating a new sudo user it is the following commands
 
@@ -31,6 +31,16 @@ Useradd team1
 Passwd team1 
 
 Usermod -aG sudo team1
+
+Creating a user for deployer
+
+useradd deployer 
+
+passwd deployer 
+
+usermod -aG sudo deployer
+
+
 
 
 
