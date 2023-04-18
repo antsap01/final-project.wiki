@@ -80,6 +80,18 @@ once this is installed go to the /etc/ansible/hosts file and add the following t
 
 ![image](https://user-images.githubusercontent.com/113813026/232660745-9d32fd68-906d-4c52-91fd-d5c5634be061.png)
 
+once this is done save the file and then go to /etc/ansible/ansible.cfg
+
+![image](https://user-images.githubusercontent.com/113813026/232661118-a16ad805-a8ee-41e9-bef1-e81326d35adf.png)
+
+make sure this part of the config file is uncommented. 
+
+Once this is done you should be able to run ansible linux -m ping which will ping all the hosts in the hosts config file
+
+(note, inorder to ping the windows boxes you will have to make sure OpenSSH is installed on configured on mgmt1 and the other windows boxes). 
+
+
+
 
 
 
