@@ -95,6 +95,7 @@ Inorder to eliminate the password login create a rsa key chain just like you did
 move your public key to mgmt2 with WinSCP (will have to install over the internet)
 
 
+![image](https://user-images.githubusercontent.com/113813026/232673334-bdb23891-c052-4012-bbae-45b1739c5074.png)
 
 
 
