@@ -90,6 +90,11 @@ Once this is done you should be able to run ansible linux -m ping which will pin
 
 (note, inorder to ping the windows boxes you will have to make sure OpenSSH is installed on configured on mgmt1 and the other windows boxes). 
 
+Inorder to eliminate the password login create a rsa key chain just like you did on mgmt2
+
+move your public key to mgmt2 with WinSCP (will have to install over the internet)
+
+
 
 
 
