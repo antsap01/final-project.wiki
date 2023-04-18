@@ -8,7 +8,7 @@
 |[dhcp1](https://github.com/antsap01/final-project/wiki/DHCP1-and-DHCP2)|172.16.1.10|Centos 7| 
 |[dhcp2](https://github.com/antsap01/final-project/wiki/DHCP1-and-DHCP2)|172.16.1.12|Centos 7|
 |[mgmt2](https://github.com/antsap01/final-project/wiki/MGMT2)|172.16.200|Ubuntu |
-
+|[DFS01 and DFS02](https://github.com/antsap01/final-project/wiki/DFS-share)|172.16.1.15|windows 2019 server|
 Network diagram 
 
 ![image](https://user-images.githubusercontent.com/113813026/230225895-3a4ef63e-d540-4382-a06e-5f7acc5ceade.png)
