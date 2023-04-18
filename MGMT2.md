@@ -64,20 +64,21 @@ this file should contain the id_rsa.pub key you created on mgmt2
 
 ![image](https://user-images.githubusercontent.com/113813026/232517400-2031e98c-ace5-4a36-ad54-db0f612470f4.png)
 
+once the ssh keys are created run these commands (screenshot below)
+
+![image](https://user-images.githubusercontent.com/113813026/232660209-634aeb57-078d-4bce-ac75-33e093968c1c.png)
+
+this opens up the ssh connection for 14400 seconds so you don't need to enter the passphrase for logging in
+
 downloading ansible on mgmt2: 
 
 run the command 
 
 sudo apt install ansible sshpass python3-paramiko
 
-after this is intalled run mkdir -r ansible/roles in your home directory 
+once this is installed go to the /etc/ansible/hosts file and add the following to the bottom of the config file
 
-![image](https://user-images.githubusercontent.com/113813026/232530653-7d014556-d12c-41a2-a026-6f0a486ac7a0.png)
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/113813026/232660745-9d32fd68-906d-4c52-91fd-d5c5634be061.png)
 
 
 
