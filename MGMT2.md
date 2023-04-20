@@ -9,8 +9,6 @@ Create a configuration that looks like this
 
 ![image](https://user-images.githubusercontent.com/113813026/232259310-1ed6f73f-2f88-47f3-b1bf-fbbc32b8a473.png)
 
-
-
 run netplan apply to set these settings and to check if these settings worked run ip addr
 
 ![image](https://user-images.githubusercontent.com/113813026/231943264-74efec84-ac7c-4a9c-b896-bab9d63ed62a.png)
@@ -72,15 +70,14 @@ this opens up the ssh connection for 14400 seconds so you don't need to enter th
 
 downloading ansible on mgmt2: 
 
-run the command 
+run the command
 
 sudo apt install ansible sshpass python3-paramiko
 
-once this is installed go to the /etc/ansible/hosts file and add the following to the bottom of the config file
+once this is installed make a ansible directory in your /home/deployer directory and a roles directory in the ansible directory 
 
-![image](https://user-images.githubusercontent.com/113813026/232660745-9d32fd68-906d-4c52-91fd-d5c5634be061.png)
+![image](https://user-images.githubusercontent.com/113813026/233227501-6a3c3b31-5352-4937-97a1-55eab3839383.png)
 
-once this is done save the file and then go to /etc/ansible/ansible.cfg
 
 ![image](https://user-images.githubusercontent.com/113813026/232661118-a16ad805-a8ee-41e9-bef1-e81326d35adf.png)
 
@@ -90,12 +87,19 @@ Once this is done you should be able to run ansible linux -m ping which will pin
 
 (note, inorder to ping the windows boxes you will have to make sure OpenSSH is installed on configured on mgmt1 and the other windows boxes). 
 
-Inorder to eliminate the password login create a rsa key chain just like you did on mgmt2
+to do this run these commands on all windows boxes via powershell (except workstations and the firewall)
 
-move your public key to mgmt2 with WinSCP (will have to install over the internet)
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
 
+Start-Service sshd
 
-![image](https://user-images.githubusercontent.com/113813026/232673334-bdb23891-c052-4012-bbae-45b1739c5074.png)
+Set-Service -Name sshd -StartupType 'Automatic'
+
+Set the default shell to powershell with these commands
+
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
 
 
 
