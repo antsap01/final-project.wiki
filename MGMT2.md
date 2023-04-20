@@ -78,6 +78,7 @@ once this is installed make a ansible directory in your /home/deployer directory
 
 ![image](https://user-images.githubusercontent.com/113813026/233227501-6a3c3b31-5352-4937-97a1-55eab3839383.png)
 
+after these are created go into the ansible.cfg file in the /etc/ansible directory and make this change to the file (screen shot below)
 
 ![image](https://user-images.githubusercontent.com/113813026/232661118-a16ad805-a8ee-41e9-bef1-e81326d35adf.png)
 
