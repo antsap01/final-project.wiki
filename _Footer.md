@@ -11,4 +11,4 @@
 |[DFS01 and DFS02](https://github.com/antsap01/final-project/wiki/DFS-share)|172.16.1.15|windows 2019 server|
 Network diagram 
 
-![image](https://user-images.githubusercontent.com/113813026/230225895-3a4ef63e-d540-4382-a06e-5f7acc5ceade.png)
+![image](https://user-images.githubusercontent.com/113813026/233452732-85e33055-c65b-45c5-945d-f80b073b14e1.png)
