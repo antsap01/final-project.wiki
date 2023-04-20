@@ -10,7 +10,7 @@
 |[mgmt2](https://github.com/antsap01/final-project/wiki/MGMT2)|172.16.200|Ubuntu |
 |[DFS01](https://github.com/antsap01/final-project/wiki/DFS-share)|172.16.1.19|windows 2019 server|
 |[DFS02](https://github.com/antsap01/final-project/wiki/DFS-share)|172.16.1.20|windows 2019 server|
-|[https://github.com/antsap01/final-project/wiki/UTIL](UTIL)|172.16.1.15|centos 7|
+|[UTIL](https://github.com/antsap01/final-project/wiki/UTIL)|172.16.1.15|centos 7|
 Network diagram 
 
 ![image](https://user-images.githubusercontent.com/113813026/233452732-85e33055-c65b-45c5-945d-f80b073b14e1.png)
