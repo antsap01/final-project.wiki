@@ -84,7 +84,14 @@ after these are created go into the ansible.cfg file in the /etc/ansible directo
 
 make sure this part of the config file is uncommented. 
 
-Once this is done you should be able to run ansible linux -m ping which will ping all the hosts in the hosts config file
+Once this is done make a inventory.txt file in your /home/deployer/ansible directory and make it look like this 
+
+![image](https://user-images.githubusercontent.com/113813026/233228004-278ababc-6b7f-443c-9add-10b9d666ac7e.png)
+
+run ansible linux -i inventory.txt -m ping 
+
+![image](https://user-images.githubusercontent.com/113813026/233228115-9ca98613-4347-4a26-83a9-a60e795f2e86.png)
+
 
 (note, inorder to ping the windows boxes you will have to make sure OpenSSH is installed on configured on mgmt1 and the other windows boxes). 
 
@@ -102,6 +109,9 @@ Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsoleP
 
 New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
 
+once these commands are run on all your windows boxes (MGMT1, DCO1 & DC03, DFS01 & DFS02) run this command 
+
+![image](https://user-images.githubusercontent.com/113813026/233228645-88d68568-7cee-4da4-a6b1-12f26d30ecd5.png)
 
 
 
