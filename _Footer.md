@@ -2,7 +2,7 @@
 |-----|------------|------------|
 |[WK1](https://github.com/antsap01/final-project/wiki/WK1-and-WK2)|172.16.1.102|windows 10|
 |[Wk2](https://github.com/antsap01/final-project/wiki/WK1-and-WK2)|172.16.1.101|windows 10|
-|[MGMT](https://github.com/antsap01/final-project/wiki/MGMT01)|172.16.1.14|windows 10|
+|[MGMT1](https://github.com/antsap01/final-project/wiki/MGMT01)|172.16.1.14|windows 10|
 |[DC01](https://github.com/antsap01/final-project/wiki/DC01)|172.16.1.12|Windows 2019 server|
 |[DC03](https://github.com/antsap01/final-project/wiki/DC03)|172.16.1.13|Windows 2019 server|
 |[dhcp1](https://github.com/antsap01/final-project/wiki/DHCP1-and-DHCP2)|172.16.1.10|Centos 7| 
