@@ -125,5 +125,10 @@ after this is created run the command _ansible-playbook -i inventory.txt roles/n
 
 ![image](https://user-images.githubusercontent.com/113813026/235225479-11362396-94de-4414-873f-c67d5d73380f.png)
 
+to check if this was properly installed go to util and run systemctl status nginx and you should see this 
+
+![image](https://user-images.githubusercontent.com/113813026/235244963-04fae5bd-1523-44a8-abf1-df9c4af55422.png)
+
+
 **installing an apt package with ansible-playbook onto util** 
 
