@@ -129,6 +129,19 @@ to check if this was properly installed go to util and run systemctl status ngin
 
 ![image](https://user-images.githubusercontent.com/113813026/235244963-04fae5bd-1523-44a8-abf1-df9c4af55422.png)
 
+**installing an apt package with ansible-playbook onto util**
 
-**installing an apt package with ansible-playbook onto util** 
+**creating a new user on util** 
+
+go into the role directory and create a file called new-user.yml and put the following into the file 
+
+![image](https://user-images.githubusercontent.com/113813026/235267394-87c9deda-2318-4e8d-bfdf-bbbf02c402ad.png)
+
+next run the command _ansible-playbook -i inventory.txt roles/new-user.yml_
+
+once this is ran you can check by logging into the user via util
+
+![image](https://user-images.githubusercontent.com/113813026/235267562-1c77307a-77a7-477a-a922-da568c3c3f5b.png)
+
+
 
