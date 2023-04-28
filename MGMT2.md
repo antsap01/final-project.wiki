@@ -113,7 +113,12 @@ once these commands are run on all your windows boxes (MGMT1, DCO1 & DC03, DFS01
 
 ![image](https://user-images.githubusercontent.com/113813026/233228645-88d68568-7cee-4da4-a6b1-12f26d30ecd5.png)
 
+**Installing a YUM package (nginx) with ansible playbook onto util**
 
+To start this we want to install the nginx package that ansible will then install onto util later. Do this by running _ansible-galaxy install geerlingguy.nginx -p roles/_
 
+Once this is done go into the roles directory and create a nginx.yml file and create the following in the file 
 
+![image](https://user-images.githubusercontent.com/113813026/235224225-
+b5cad57e-7950-40d4-a99c-647545ddaa84.png)
 
