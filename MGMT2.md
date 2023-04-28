@@ -119,6 +119,6 @@ To start this we want to install the nginx package that ansible will then instal
 
 Once this is done go into the roles directory and create a nginx.yml file and create the following in the file 
 
-![image](https://user-images.githubusercontent.com/113813026/235224225-
-b5cad57e-7950-40d4-a99c-647545ddaa84.png)
+![image](https://user-images.githubusercontent.com/113813026/235224356-c66fb57d-9b33-4dac-ae22-66095fd68978.png)
 
+after this is created run the command 
