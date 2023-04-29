@@ -133,12 +133,7 @@ to check if this was properly installed go to util and run systemctl status ngin
 
 to do this we have to get the apache package first and we do this by running the command _ansible-galaxy install geerlingguy.apache -p roles/_
 
-once this package is install create a yaml file called 
-
-**creating a new user on util** 
-
-go into the role directory and create a file called new-user.yml and put the following into the file apache-install.yml and add the following:
-
+once this package is install create a yaml called  apache-install.yml and add the following:
 
 ![image](https://user-images.githubusercontent.com/113813026/235272776-4b87a9b4-9e9c-4045-8bcf-b306541dc57d.png)
 
@@ -147,6 +142,10 @@ next run _sudo ansible-playbook roles/apache-install.yml_
 if this worked you should be able to run _systemctl status apache2_ and your output will look like this:
 
 ![image](https://user-images.githubusercontent.com/113813026/235272873-8646f0da-3d51-4210-b65a-b8820af71ead.png)
+
+**creating a new user on util** 
+
+go into the role directory and create a file called new-user.yml 
 
 ![image](https://user-images.githubusercontent.com/113813026/235267394-87c9deda-2318-4e8d-bfdf-bbbf02c402ad.png)
 
