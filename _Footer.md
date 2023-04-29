@@ -14,4 +14,4 @@
 |docker|172.16.1.5|ubuntu|
 Network diagram 
 
-![image](https://user-images.githubusercontent.com/113813026/233452732-85e33055-c65b-45c5-945d-f80b073b14e1.png)
+![image](https://user-images.githubusercontent.com/113813026/235280816-ec59757e-5870-405b-8394-bafe44278abc.png)
